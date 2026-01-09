@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pencatatan Keuangan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-item" onclick="showPage('home')">
+    <svg class="icon" viewBox="0 0 24 24">
+      <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+    </svg>
+    Home
+  </div>
+  <div class="nav-item" onclick="showPage('history')">
+    <svg class="icon" viewBox="0 0 24 24">
+      <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28h.79l5 4.99L20.49 19z"/>
+    </svg>
+    History
+  </div>
+</nav>
+
+<header>
+  <h1 id="headerTitle">SELAMAT DATANG DI WEBSITE PENCATATAN<br>PENGELUARAN DAN PEMASUKAN</h1>
+</header>
+
+<main>
+  <!-- HOME -->
+  <div class="page active" id="homePage">
+    <div class="content-box">
+
+      <div class="dropdown">
+        <button class="dropdown-btn" onclick="toggleDropdown()">
+          <span id="selectedText">Pilih Jenis Transaksi</span>
+          <span class="arrow" id="arrow">▼</span>
+        </button>
+        <div class="dropdown-content" id="dropdownContent">
+          <div class="dropdown-item" onclick="selectType('Pengeluaran')">Pengeluaran</div>
+          <div class="dropdown-item" onclick="selectType('Pemasukan')">Pemasukan</div>
+        </div>
+      </div>
+
+      <div class="date-group" id="dateGroup">
+        <label class="date-label" id="dateLabel"></label>
+        <input type="date" id="dateInput">
+      </div>
+
+      <div class="input-group">
+        <input type="text" id="nominalInput" placeholder="Masukan Nominal">
+      </div>
+
+      <button class="submit-btn" id="submitBtn" onclick="submitData()" disabled>Masukan</button>
+    </div>
+  </div>
+
+  <!-- HISTORY -->
+  <div class="page" id="historyPage">
+    <div class="content-box">
+      <div id="historyList"></div>
+    </div>
+  </div>
+</main>
+
+<footer>&copy; 2026 kelompok merah</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

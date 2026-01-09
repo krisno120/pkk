@@ -1,0 +1,226 @@
+/* === RESET === */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === NAV === */
+nav {
+  background: #dc143c;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-item {
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.icon { width: 22px; fill: white; }
+
+/* === HEADER === */
+header {
+  background: white;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 { color: #dc143c; font-size: 20px; }
+
+/* === MAIN === */
+main {
+  flex: 1;
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+  width: 100%;
+}
+
+.content-box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.page { display: none; }
+.page.active { display: block; }
+
+/* === INPUT === */
+.dropdown-btn,
+input,
+.submit-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 15px;
+  border-radius: 8px;
+}
+
+.dropdown-btn {
+  border: 2px solid #dc143c;
+  color: #dc143c;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+}
+
+.dropdown-btn.active {
+  background: #dc143c;
+  color: white;
+}
+
+.dropdown-content {
+  display: none;
+  margin-top: 6px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dropdown-content.show { display: block; }
+
+.dropdown-item {
+  padding: 12px;
+  background: white;
+}
+
+.dropdown-item:hover { background: #ffe6e6; }
+
+input {
+  border: 2px solid #ddd;
+}
+
+.submit-btn {
+  margin-top: 14px;
+  background: #dc143c;
+  color: white;
+  border: none;
+  font-weight: bold;
+}
+
+.submit-btn:disabled {
+  background: #ccc;
+}
+
+/* === HISTORY === */
+.month-group {
+  margin-bottom: 25px;
+}
+
+.month-header {
+  background: #f1f1f1;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.rekap .out { color: #dc143c; font-weight: bold; }
+.rekap .in { color: #28a745; font-weight: bold; }
+
+.history-item {
+  background: #fafafa;
+  border-left: 4px solid #dc143c;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.month-recap .out {
+  color: #dc3545;        
+  font-weight: 600;
+}
+
+.month-recap .in {
+  color: #198754;       
+  font-weight: 600;
+}
+
+
+.history-item.pemasukan { border-color: #28a745; }
+
+.history-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+/* === BUTTON EDIT DELETE === */
+.btn {
+  flex: 1;
+  padding: 8px;
+  border-radius: 20px;
+  border: none;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.btn-edit {
+  background: #d7f8e3;              /* merah soft */
+  color: #226f18;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;               /* ujung tumpul */
+  font-size: 13px;
+  font-weight: 500;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.btn-edit:hover {
+  background: #bff1ca;              /* sedikit lebih gelap */
+}
+
+.btn-edit:active {
+  transform: scale(0.97);
+}
+
+
+
+.btn-delete {
+  background: #f8d7da;              /* merah soft */
+  color: #842029;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;               /* ujung tumpul */
+  font-size: 13px;
+  font-weight: 500;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.btn-delete:hover {
+  background: #f1bfc4;              /* sedikit lebih gelap */
+}
+
+.btn-delete:active {
+  transform: scale(0.97);
+}
+
+
+/* === FOOTER === */
+footer {
+  background: #dc143c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 480px) {
+  h1 { font-size: 17px; }
+  .content-box { padding: 18px; }
+  .btn { font-size: 12px; }
+}
